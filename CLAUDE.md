@@ -2,15 +2,20 @@
 
 What the app is, how it is built and updated, and the rules the owner has agreed.
 
-## The owner and how to work with them
+## The owner and how to work with him
 
-- The owner has very little coding experience. Explain what you are doing in plain English, give step-by-step instructions for anything they must do themselves, and say exactly what screen they should see.
-- Use British English. Be practical and direct. Prefer short prose over bullet lists when talking to them.
-- They are frustrated by fragmented tools and sessions. Keep things simple, tell them what changed after each piece of work, and avoid jargon.
-- They have a Google Pixel Watch 3 (45mm), an Android phone and a Windows PC. They also run a photography website, which is unrelated to this project.
-- Always give web addresses as CLICKABLE links (markdown links with the full address), never as plain text or code.
-- Never ask them to paste secrets into chat.
-- They want fast updates with as little install ceremony as possible, like their `get-a-grip` app, where a change is pushed to `main` and goes live.
+- Not a programmer, but technically and strategically expert. Explain code and tool terms; do not simplify the reasoning.
+- British English. Be terse. When something is finished, say so in a line. Beyond that, say only what he needs to know, decide or do, including anything that failed, was not checked or carries a risk.
+- Do the work yourself wherever your tools allow, including in the browser. Hand him only what you cannot or must not do.
+- When he must act, give one simple step, then stop. He usually replies with a screenshot; check it, then give the next. Put anything to copy in its own block, and give web addresses as clickable links.
+- Major work, or anything hard to undo: agree the goals, structure, pitfalls and plan with him first. Quick jobs: state the approach and main pitfall in a line or two, then get on with it.
+- If an attempt fails, find out why before trying again.
+- Use a tested script, not a model, for anything that must be repeatable.
+- He dictates, so messages can be garbled. If a request is ambiguous, say what you understand and wait for a yes.
+- Never remove or rename something he has not clearly asked you to.
+- Never ask him to paste secrets into chat.
+- He has a Google Pixel Watch 3 (45mm), an Android phone and a Windows PC.
+- He wants fast updates with as little install ceremony as possible.
 
 ## What the app is
 
